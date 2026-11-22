@@ -1,7 +1,7 @@
 class JiraCommands < Formula
   desc "Terminal client for the Jira ecosystem — fast, cross-platform, built in Rust"
   homepage "https://github.com/mulhamna/jira-commands"
-  version "3.1.0"
+  version "3.2.0"
   license "MIT"
 
   # jirac is an independent CLI tool for the Jira ecosystem.
@@ -10,24 +10,24 @@ class JiraCommands < Formula
   on_macos do
     on_arm do
       url "https://github.com/mulhamna/jira-commands/releases/download/v#{version}/jirac-macos-aarch64.tar.gz"
-      sha256 "7623e2b920fc01ff169edd843b6faa70e89a63d052cd7857fcd6131bca72d482"
+      sha256 "b5227329f3f84ff641a847e4424f0a6a1f68e32b2aa5eaea14d10804907c5817"
     end
 
     on_intel do
       url "https://github.com/mulhamna/jira-commands/releases/download/v#{version}/jirac-macos-x86_64.tar.gz"
-      sha256 "2a216f6e05291de4d3b3623367c6b33b09e2a3d0ed22ba3677bc8120922206ac"
+      sha256 "fd366846bf6c610501bc1e78569308f2c74da8b70a6ae93eb9d321f788958fd9"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/mulhamna/jira-commands/releases/download/v#{version}/jirac-linux-aarch64.tar.gz"
-      sha256 "470bba4390f54523db14796e41d4d5312c090400221f665dcb00905a4fa3a08b"
+      sha256 "0490240aebcd1ef0d5283f617533ea079ec56552dd382ad3567d08e97f360df6"
     end
 
     on_intel do
       url "https://github.com/mulhamna/jira-commands/releases/download/v#{version}/jirac-linux-x86_64.tar.gz"
-      sha256 "863c440ab581fddb36a3d7af468de3fbd114c1453572e25efd0f9ac43f43e4d5"
+      sha256 "2b77801e3ebaadaeb7c176df0fb6678ba7a34aa192181f58331a85b2a3789160"
     end
   end
 
